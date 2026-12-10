@@ -1,0 +1,22 @@
+{
+    "name": "LKGVTuber",
+    "rootNamespace": "LKGVTuber",
+    "references": [
+        "Mediapipe.Runtime",
+        "VRM10",
+        "UniGLTF",
+        "UniGLTF.Utils",
+        "UniHumanoid",
+        "Unity.RenderPipelines.Core.Runtime",
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

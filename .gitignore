@@ -1,0 +1,33 @@
+# Generated Unity and Visual Studio files
+/A_Unity/LKG-VTuber-Unity/[Ll]ibrary/
+/A_Unity/LKG-VTuber-Unity/[Tt]emp/
+/A_Unity/LKG-VTuber-Unity/[Oo]bj/
+/A_Unity/LKG-VTuber-Unity/[Ll]ogs/
+/A_Unity/LKG-VTuber-Unity/[Uu]ser[Ss]ettings/
+/A_Unity/LKG-VTuber-Unity/.vs/
+/A_Unity/LKG-VTuber-Unity/*.csproj
+/A_Unity/LKG-VTuber-Unity/*.sln
+/A_Unity/LKG-VTuber-Unity/Recordings/
+/UnityBuild/
+
+# Looking Glass Unity Plugin 4.0.1-alpha distribution
+/A_Unity/LKG-VTuber-Unity/Assets/Looking Glass Plugin/
+/A_Unity/LKG-VTuber-Unity/Assets/Looking Glass Plugin.meta
+/A_Unity/LKG-VTuber-Unity/Packages/com.unity.render-pipelines.core/
+/A_Unity/LKG-VTuber-Unity/Packages/com.unity.render-pipelines.universal/
+/A_Unity/LKG-VTuber-Unity/Packages/jp.keijiro.klak.spout/
+/A_Unity/LKG-VTuber-Unity/Packages/jp.keijiro.klak.syphon/
+
+# Local credentials and editor files
+.env
+.env.*
+!.env.example
+*.pfx
+*.keystore
+*.jks
+Thumbs.db
+.DS_Store
+
+# Local VRM avatar files
+*.[vV][rR][mM]
+*.[vV][rR][mM].meta

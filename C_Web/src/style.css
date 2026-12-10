@@ -1,0 +1,30 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #0b0b12; color: #e8e8f0;
+  font-family: system-ui, "Segoe UI", "Hiragino Sans", "Yu Gothic UI", sans-serif; font-size: 14px; }
+#app { display: flex; height: 100%; }
+#panel { width: 320px; flex: none; overflow-y: auto; padding: 14px 16px; background: #14141f; border-right: 1px solid #262638; }
+#stage { flex: 1; position: relative; min-width: 0; }
+#stage canvas { width: 100%; height: 100%; display: block; }
+h1 { font-size: 17px; margin: 0 0 10px; }
+h1 small { font-size: 12px; color: #9a9ab0; font-weight: normal; margin-left: 4px; }
+h2 { font-size: 13px; margin: 0 0 6px; color: #b8b8d0; }
+section { margin-bottom: 14px; }
+#status { font-size: 13px; color: #ffd479; min-height: 1.4em; }
+#stats { font-size: 12px; color: #8a8aa0; font-variant-numeric: tabular-nums; white-space: pre-line; }
+button, .lkg-button { width: 100%; padding: 9px 10px; margin: 4px 0; border: 1px solid #3b3b58; border-radius: 6px;
+  background: #25253a; color: #fff; font-size: 14px; cursor: pointer; }
+button:hover:not(:disabled) { background: #30304c; }
+button:disabled { opacity: .5; cursor: default; }
+/* VRButton / Looking Glass ボタンは絶対配置なので、パネル内に収める */
+#lkgHolder > * { position: static !important; left: auto !important; bottom: auto !important; width: 100% !important;
+  margin: 4px 0 !important; transform: none !important; }
+label { display: block; margin: 4px 0; cursor: pointer; }
+label.slider { cursor: default; }
+label.slider input { width: 100%; }
+label.slider span { color: #9a9ab0; float: right; font-variant-numeric: tabular-nums; }
+.hint { font-size: 12px; color: #8a8aa0; margin: 4px 0 0; line-height: 1.5; }
+.preview { position: relative; width: 100%; aspect-ratio: 4 / 3; background: #000; border-radius: 6px; overflow: hidden; }
+.preview video, .preview canvas { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scaleX(-1); }
+#dropOverlay { display: none; position: fixed; inset: 0; background: rgba(20, 20, 40, .85); color: #fff; font-size: 22px;
+  align-items: center; justify-content: center; z-index: 10; pointer-events: none; }
+body.dragging #dropOverlay { display: flex; }

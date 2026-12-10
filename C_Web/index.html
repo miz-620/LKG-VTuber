@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LKG VTuber (C案 Web版プロトタイプ)</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <aside id="panel">
+        <h1>LKG VTuber <small>C案プロトタイプ</small></h1>
+
+        <section>
+          <div id="status">準備中…</div>
+          <div id="stats">描画 -- fps / 推定 -- fps</div>
+        </section>
+
+        <section>
+          <button id="startCam">① カメラ開始</button>
+          <div id="lkgHolder"><!-- ② Enter Looking Glass ボタンがここに入る --></div>
+          <p class="hint">↑「ENTER LOOKING GLASS」を押すと LKG 用のウィンドウが開きます。LKG 上に直接開かなかったときは、小窓を LKG の画面へドラッグしてダブルクリック（全画面）してください。</p>
+        </section>
+
+        <section class="preview">
+          <video id="video" playsinline muted></video>
+          <canvas id="overlay"></canvas>
+        </section>
+
+        <section>
+          <h2>トラッキング</h2>
+          <label><input type="checkbox" id="optBody" checked /> 体・腕</label>
+          <label><input type="checkbox" id="optHands" checked /> 手・指</label>
+          <label><input type="checkbox" id="optHappy" checked /> 笑顔で「喜」表情</label>
+          <label><input type="checkbox" id="optLight" /> 軽量モード（体と手を隔フレーム推定）</label>
+          <label><input type="checkbox" id="optOverlay" checked /> ランドマークを表示</label>
+        </section>
+
+        <section>
+          <h2>Looking Glass 表示</h2>
+          <label class="slider">注視点の高さ <span id="vTargetY"></span>
+            <input type="range" id="targetY" min="0.5" max="1.8" step="0.01" /></label>
+          <label class="slider">表示範囲（小さいほど寄り） <span id="vTargetDiam"></span>
+            <input type="range" id="targetDiam" min="0.3" max="2.5" step="0.01" /></label>
+          <label class="slider">注視点の前後 <span id="vTargetZ"></span>
+            <input type="range" id="targetZ" min="-0.5" max="0.5" step="0.01" /></label>
+          <label class="slider">立体感 <span id="vDepthiness"></span>
+            <input type="range" id="depthiness" min="0" max="2" step="0.05" /></label>
+        </section>
+
+        <section>
+          <h2>モデル</h2>
+          <input type="file" id="vrmFile" accept=".vrm" />
+          <p class="hint">VRM ファイルを画面にドラッグ＆ドロップしても読み込めます。</p>
+        </section>
+      </aside>
+
+      <main id="stage"></main>
+    </div>
+    <div id="dropOverlay">VRM をドロップして読み込み</div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
