@@ -72,6 +72,6 @@ UniVRM の MToon はそれを読み込まないため 1 視点にしか描かれ
 
 - [Unity URP テンプレートの著作権と Unity Companion License](../licenses/Unity-URP-Template-LICENSE.txt)
 - [UniVRM と MToon](../licenses/UniVRM-LICENSE.txt)
-- [MediaPipeUnityPlugin](../licenses/MediaPipeUnityPlugin-LICENSE.txt)
+- [MediaPipeUnityPlugin の MIT ライセンス](../licenses/MediaPipeUnityPlugin-LICENSE.txt)と[同梱ライブラリのライセンス表示](../licenses/MediaPipeUnityPlugin-Third-Party-Notices.md)
 - [MediaPipe](../licenses/Apache-2.0.txt)
 - [AvatarSample_A の利用条件](https://hub.vroid.com/characters/2843975675147313744/models/5644550979324015604)
